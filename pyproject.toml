@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gitviz"
+version = "0.1.0"
+description = "A small, stdlib-only git repository analyser: ASCII commit graph, contributors, code churn, commit heatmap and language breakdown."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Sirisha Pinisetti" }]
+keywords = ["git", "visualisation", "cli", "statistics"]
+dependencies = []
+
+[project.scripts]
+gitviz = "gitviz.cli:main"
+
+[tool.setuptools]
+packages = ["gitviz"]
